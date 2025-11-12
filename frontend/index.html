@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gestión de Psicóloga</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">
+            <div class="logo-icon">🧠</div>
+            <div class="logo-text">PsicoApp</div>
+        </div>
+        <nav>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#" class="nav-link active" data-tab="dashboard">
+                        <span class="nav-icon">📊</span>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link" data-tab="patients">
+                        <span class="nav-icon">👥</span>
+                        <span>Pacientes</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link" data-tab="appointments">
+                        <span class="nav-icon">📅</span>
+                        <span>Citas</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Top Bar -->
+        <div class="top-bar">
+            <div class="welcome">
+                <h2>Bienvenida, Dra. María</h2>
+                <p>Hoy es un gran día para ayudar a tus pacientes</p>
+            </div>
+            <div class="user-info">
+                <div class="user-avatar">DM</div>
+            </div>
+        </div>
+
+        <!-- Dashboard Tab -->
+        <div id="dashboard" class="tab-content active">
+            <div class="dashboard-grid">
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <div class="stat-icon">👥</div>
+                    </div>
+                    <div class="stat-number" id="totalPatients">0</div>
+                    <div class="stat-label">Total Pacientes</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <div class="stat-icon">📅</div>
+                    </div>
+                    <div class="stat-number" id="totalAppointments">0</div>
+                    <div class="stat-label">Citas Programadas</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <div class="stat-icon">✅</div>
+                    </div>
+                    <div class="stat-number" id="completedAppointments">0</div>
+                    <div class="stat-label">Citas Completadas</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Patients Tab -->
+        <div id="patients" class="tab-content">
+            <div class="content-section">
+                <div class="section-header">
+                    <h2 class="section-title">Gestión de Pacientes</h2>
+                    <button id="addPatientBtn" class="btn-primary">
+                        <span>➕</span>
+                        <span>Agregar Paciente</span>
+                    </button>
+                </div>
+                <div id="patientsList" class="list-container"></div>
+            </div>
+        </div>
+
+        <!-- Appointments Tab -->
+        <div id="appointments" class="tab-content">
+            <div class="content-section">
+                <div class="section-header">
+                    <h2 class="section-title">Gestión de Citas</h2>
+                    <button id="addAppointmentBtn" class="btn-primary">
+                        <span>➕</span>
+                        <span>Agregar Cita</span>
+                    </button>
+                </div>
+                <div id="appointmentsList" class="list-container"></div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script type="module" src="scripts/main.js"></script>
+</body>
+</html>
